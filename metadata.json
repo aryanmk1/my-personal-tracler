@@ -1,0 +1,6 @@
+{
+  "name": "Workout and Fitness Tracker",
+  "description": "A high-performance centralised fitness and workout tracker that replicates Hevy style logging combined with Garmin biometrics and Gemini-powered athletic coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
